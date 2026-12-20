@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520">
+<rect width="1000" height="520" rx="24" fill="#17100d"/>
+<text x="40" y="60" font-family="Arial" font-size="38" font-weight="bold" fill="#ffb347">Zaika Dashboard</text>
+<text x="40" y="95" font-family="Arial" font-size="19" fill="#e8cdb8">Restaurant and Food Delivery Analytics - Ahmedabad</text>
+<g font-family="Arial">
+<rect x="40" y="125" width="210" height="105" rx="16" fill="#2b1b14"/><text x="60" y="160" font-size="16" fill="#e8cdb8">Total Orders</text><text x="60" y="205" font-size="34" font-weight="bold" fill="white">13,060</text>
+<rect x="270" y="125" width="210" height="105" rx="16" fill="#2b1b14"/><text x="290" y="160" font-size="16" fill="#e8cdb8">Online Orders</text><text x="290" y="205" font-size="34" font-weight="bold" fill="white">8,390</text>
+<rect x="500" y="125" width="210" height="105" rx="16" fill="#2b1b14"/><text x="520" y="160" font-size="16" fill="#e8cdb8">Zomato</text><text x="520" y="205" font-size="34" font-weight="bold" fill="white">4,464</text>
+<rect x="730" y="125" width="210" height="105" rx="16" fill="#2b1b14"/><text x="750" y="160" font-size="16" fill="#e8cdb8">Swiggy</text><text x="750" y="205" font-size="34" font-weight="bold" fill="white">3,926</text>
+</g>
+<g fill="#ff5e62"><rect x="60" y="390" width="70" height="80" rx="8"/><rect x="160" y="350" width="70" height="120" rx="8" fill="#ffb347"/><rect x="260" y="320" width="70" height="150" rx="8"/><rect x="360" y="370" width="70" height="100" rx="8" fill="#ffb347"/><rect x="460" y="300" width="70" height="170" rx="8"/></g>
+<text x="40" y="285" font-family="Arial" font-size="20" fill="white">Outlet-wise Orders</text>
+<text x="620" y="330" font-family="Arial" font-size="22" fill="#ffb347">Star Item</text>
+<text x="620" y="370" font-family="Arial" font-size="30" font-weight="bold" fill="white">Paneer Butter Masala</text>
+<text x="620" y="410" font-family="Arial" font-size="18" fill="#e8cdb8">Top selling item across 5 outlets</text>
+</svg>
