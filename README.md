@@ -30,3 +30,6 @@ The Excel workbook with Lookup Demo and Power BI build steps is available on req
 
 ## Connect
 - LinkedIn: https://www.linkedin.com/in/saloni-modi-data-analyst
+
+## More projects
+- [Hospital Management Dashboard](hospital-dashboard/) — 6,500 sample patients, department and revenue analysis with slicers
