@@ -17,7 +17,7 @@ Analysis of 13,060 sample food-delivery orders across 5 Ahmedabad outlets
 - Repeat customers, average order value, delivery time and ratings tracked outlet-wise
 
 ## Tools used
-- Microsoft Excel — Pivot Tables, XLOOKUP/VLOOKUP, INDEX-MATCH, dashboard with filters
+- Microsoft Excel — Pivot Tables, VLOOKUP, INDEX-MATCH, dashboard with filters
 - Power BI — data modelling, DAX measures, slicers
 - SQL / Python for data cleaning and checks
 
