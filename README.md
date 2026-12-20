@@ -33,3 +33,4 @@ The Excel workbook with Lookup Demo and Power BI build steps is available on req
 
 ## More projects
 - [Hospital Management Dashboard](hospital-dashboard/) — 6,500 sample patients, department and revenue analysis with slicers
+- [Netflix Data Analysis](netflix-analysis/) — Python + Pandas, 4,200 sample titles
