@@ -1,0 +1,3 @@
+Rahul Sharma - Data Analyst
+Skills: Python, SQL, Pandas, NumPy, Matplotlib, machine learning, statistics, data analysis, Excel.
+Projects: sales forecasting model, customer churn prediction using Python and SQL.

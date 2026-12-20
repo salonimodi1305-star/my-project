@@ -1,0 +1,4 @@
+Data Analyst
+Looking for a Data Analyst skilled in Python, SQL, Pandas, data cleaning and data visualization.
+Experience with Power BI or Tableau dashboards, statistics and machine learning basics.
+Strong data analysis, Excel and communication skills required. NLP knowledge is a plus.

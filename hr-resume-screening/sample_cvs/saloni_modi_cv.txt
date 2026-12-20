@@ -1,0 +1,4 @@
+Saloni Modi - PGDM Data Science and Analytics
+Skills: Excel, Pivot Table, VLOOKUP, Power BI, DAX, Tableau, SQL, Python, Pandas, data cleaning, data visualization, dashboard, MIS reporting, KPI, business analysis, presentation, communication.
+Internship: Data Analyst Intern - reports and dashboards in Excel and Power BI, KPI tracking, data validation.
+Projects: Automotive dashboard, restaurant dashboard, e-commerce sales analysis.

@@ -1,0 +1,5 @@
+Business Analyst - Ahmedabad
+We need a Business Analyst with strong Excel skills including Pivot Table, VLOOKUP and XLOOKUP.
+Power BI dashboard development and DAX knowledge is required. SQL for data analysis and MIS reporting.
+KPI tracking, business analysis, stakeholder management, presentation and communication skills.
+Python and data visualization will be an advantage. Forecasting experience preferred.
